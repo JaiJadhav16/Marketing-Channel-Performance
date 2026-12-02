@@ -1,0 +1,6 @@
+Email gives the best return: ROAS of 4.92, the lowest CAC ($21.99) and the highest conversion rate (6.04%).
+Spend is split almost evenly (24-27% per channel), but Email brings in 41% of revenue while Display brings in only 10%.
+Display barely covers its cost (ROAS 1.16) and costs $90.46 per new customer, about 4.1x more than Email.
+The ranking is stable: Email had the highest ROAS in 12 of 12 months.
+
+Recommendation: Run a controlled test that moves part of the Display budget to Email and measures the extra revenue it creates. ROAS here is based on last-touch attribution, so it shows which channel got credit for a sale, not whether the sale would have happened anyway.
